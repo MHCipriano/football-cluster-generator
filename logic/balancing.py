@@ -113,7 +113,9 @@ def generate_balanced_teams(
                     if candidate_id in used_players:
                         continue
 
-                    selected_player = candidate
+                    selected_player = candidate.copy()
+                    
+                    selected_player['stratum'] = stratum_idx + 1 # para referência futura
 
                     used_players.add(candidate_id)
 

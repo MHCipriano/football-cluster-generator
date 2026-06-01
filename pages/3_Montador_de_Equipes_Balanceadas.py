@@ -130,7 +130,7 @@ with aba1:
                     
                     st.subheader(name)    
                     st.dataframe(
-                        team[key_columns],
+                        team[key_columns + ['stratum']],
                         width='stretch',
                         height=table_height,
                         hide_index=True
